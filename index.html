@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEGAS MOZ</title>
+<meta name="theme-color" content="#009639">
+<link rel="manifest" href="manifest.json">
+<style>
+body{font-family:Arial;text-align:center;background:#f4f4f4;padding:20px}
+h1{color:#009639}
+a{display:block;margin:15px auto;padding:20px;max-width:350px;color:white;text-decoration:none;font-size:22px;font-weight:bold;border-radius:15px}
+.vodacom{background:#e60000}
+.tmcel{background:#ffcc00;color:black}
+.movitel{background:#ff6600}
+p{color:#555}
+</style>
+</head>
+<body>
+<h1>📱 MEGAS MOZ 🇲🇿</h1>
+<p>Escolhe a tua operadora para comprar megas:</p>
+
+<a class="vodacom" href="tel:*111%23">🔴 VODACOM<br>*111#</a>
+
+<a class="tmcel" href="tel:*123*2%23">🟡 TMCEL / mCel<br>*123*2#</a>
+
+<a class="movitel" href="tel:*155%23">🟠 MOVITEL<br>*155#</a>
+
+<p>Confirma sempre o preço no menu da operadora antes de comprar.</p>
+
+<p><b>Criado por: Atêncio Amilcar de Joaquim</b> 🇲🇿</p>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body>
+</html>
